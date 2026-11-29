@@ -40,6 +40,17 @@ La valeur manquée (rubrique 2714, 6 830 m³) cumule deux difficultés : une uni
 - Le filtre des seuils peut écarter une bonne valeur proche d'un seuil
 - Pistes : comparer plusieurs résolutions et moteurs OCR, détecter la structure des tableaux, tester une extraction par NLP ou LLM, stocker les résultats en base SQL
 
+## Reproduire
+
+```bash
+python telecharger.py   # télécharge les PDF et les références depuis l'API Géorisques
+python analyse_pdf.py   # diagnostic natif / scan
+python ocr_pdf.py       # OCR de l'arrêté CVE 2026 (environ 4 min)
+python extraction.py    # extraction et calcul du rappel
+```
+
+Les sites sont identifiés par leur code AIOT (CVE CUD : 0007003941, Versalis Dunes : 0007000794), car une même entreprise peut exploiter plusieurs sites sur une commune.
+
 ## Installation
 
 ```bash

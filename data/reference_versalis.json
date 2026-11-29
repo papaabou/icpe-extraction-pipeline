@@ -1,335 +1,236 @@
-﻿[
-    {
-        "numeroRubrique":  "3140",
-        "nature":  "autres combustibles",
-        "alinea":  "b",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "2915",
-        "nature":  "Chauffage (procÃ©dÃ© de) fluide caloporteur organique combustible",
-        "alinea":  "1.a",
-        "regimeAutoriseAlinea":  "Enregistrement",
-        "quantiteTotale":  "85000.000",
-        "unite":  "L",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4001",
-        "nature":  "Installations prÃ©sentant un grand nombre de substances",
-        "alinea":  null,
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "1630",
-        "nature":  "Soude ou potasse caustique",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration",
-        "quantiteTotale":  "210.000",
-        "unite":  "t",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "2515",
-        "nature":  "Broyage, concassage,...et autres produits minÃ©raux ou dÃ©chets non dangereux inertes",
-        "alinea":  "1.b",
-        "regimeAutoriseAlinea":  "DÃ©claration",
-        "quantiteTotale":  "155.000",
-        "unite":  "kW",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "1436",
-        "nature":  "Liquides combustibles de point Ã©clair compris entre 60Â° C et 93Â° C (stockage ou emploi de)",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  "315.000",
-        "unite":  "t",
-        "dateMotif":  "08/12/2022"
-    },
-    {
-        "numeroRubrique":  "2660",
-        "nature":  "SupÃ©rieure Ã  10 t/j",
-        "alinea":  "a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4421",
-        "nature":  "Peroxydes organiques type C ou type D",
-        "alinea":  "1",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  "45.000",
-        "unite":  "t",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "1414",
-        "nature":  "Gaz inflammables liquÃ©fiÃ©s (remplissage ou distribution)",
-        "alinea":  "3",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "2921",
-        "nature":  "Installations de refroidissement Ã©vaporatif",
-        "alinea":  "1.a",
-        "regimeAutoriseAlinea":  "Enregistrement",
-        "quantiteTotale":  "382.800",
-        "unite":  "kW",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "1185",
-        "nature":  "QuantitÃ© susceptible d\u0027Ãªtre prÃ©sente",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  "402.600",
-        "unite":  "kg",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "3710",
-        "nature":  "Traitement des eaux rÃ©siduaires",
-        "alinea":  null,
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "3420",
-        "nature":  "gaz",
-        "alinea":  "a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "2750",
-        "nature":  "Station d\u0027Ã©puration collective d\u0027eaux rÃ©siduaires industrielles",
-        "alinea":  null,
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4718",
-        "nature":  "Gaz inflammables liquÃ©fiÃ©s de catÃ©gorie 1 et 2",
-        "alinea":  "1",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "2662",
-        "nature":  "Stockage de polymÃ¨res enregistrÃ©",
-        "alinea":  "1",
-        "regimeAutoriseAlinea":  "Enregistrement",
-        "quantiteTotale":  "125000.000",
-        "unite":  "m3",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "1185",
-        "nature":  "QuantitÃ© de fluide susceptible d\u0027Ãªtre prÃ©sente",
-        "alinea":  "3.2",
-        "regimeAutoriseAlinea":  "DÃ©claration",
-        "quantiteTotale":  "250.000",
-        "unite":  "kg",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4130",
-        "nature":  "ToxicitÃ© aiguÃ« catÃ©gorie 3 pour les voies d\u0027exposition par inhalation",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  "11.000",
-        "unite":  "t",
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "3410",
-        "nature":  "matiÃ¨res plastiques",
-        "alinea":  "h",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "3110",
-        "nature":  "Combustion",
-        "alinea":  null,
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  "349.000",
-        "unite":  "MW",
-        "dateMotif":  "08/12/2022"
-    },
-    {
-        "numeroRubrique":  "4734",
-        "nature":  "Produits pÃ©troliers spÃ©cifiques et carburants de substitution",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4725",
-        "nature":  "OxygÃ¨ne (numÃ©ro CAS 7782-44-7)",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4741",
-        "nature":  "MÃ©langes d\u0027hypochlorite de sodium classÃ©s dans la catÃ©gorie de toxicitÃ© aquatique aiguÃ« 1",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "08/12/2022"
-    },
-    {
-        "numeroRubrique":  "4741",
-        "nature":  "MÃ©langes d\u0027hypochlorite de sodium classÃ©s dans la catÃ©gorie de toxicitÃ© aquatique aiguÃ« 1",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "3410",
-        "nature":  "hydrocarbures simples",
-        "alinea":  "a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "28/05/2019"
-    },
-    {
-        "numeroRubrique":  "4331",
-        "nature":  "Liquides inflammables de catÃ©gorie 2 ou catÃ©gorie 3",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "Enregistrement",
-        "quantiteTotale":  "440.000",
-        "unite":  "t",
-        "dateMotif":  "08/12/2022"
-    },
-    {
-        "numeroRubrique":  "1434",
-        "nature":  "Liquides inflammables (remplissage ou distribution) autres que 1435",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "1414",
-        "nature":  "Installation desservant un dÃ©pÃ´t de gaz inflammables liquÃ©fiÃ©s soumis Ã  autorisation",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "4001",
-        "nature":  "Installations prÃ©sentant un grand nombre de substances",
-        "alinea":  null,
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "2560",
-        "nature":  "SupÃ©rieure Ã  150 kW, mais infÃ©rieure ou Ã©gale Ã  1 000 kW",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  "500.000",
-        "unite":  "kW",
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "4734",
-        "nature":  "Produits pÃ©troliers spÃ©cifiques et carburants de substitution",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "2910",
-        "nature":  "Combustion",
-        "alinea":  "A.2",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  "2.200",
-        "unite":  "MW",
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "4331",
-        "nature":  "Liquides inflammables de catÃ©gorie 2 ou catÃ©gorie 3",
-        "alinea":  "1",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  "1860.000",
-        "unite":  "t",
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "4718",
-        "nature":  "SupÃ©rieure ou Ã©gale Ã  50 t",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "4511",
-        "nature":  "Dangereux pour l\u0027environnement aquatique de catÃ©gorie chronique 2",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
-        "quantiteTotale":  "199.000",
-        "unite":  "t",
-        "dateMotif":  "30/03/2026"
-    },
-    {
-        "numeroRubrique":  "1434",
-        "nature":  "Liquides inflammables (remplissage ou distribution) autres que 1435",
-        "alinea":  "2",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "23/07/2021"
-    },
-    {
-        "numeroRubrique":  "1414",
-        "nature":  "Installation desservant un dÃ©pÃ´t de gaz inflammables liquÃ©fiÃ©s soumis Ã  autorisation",
-        "alinea":  "2.a",
-        "regimeAutoriseAlinea":  "Autorisation",
-        "quantiteTotale":  null,
-        "unite":  null,
-        "dateMotif":  "23/07/2021"
-    }
+[
+  {
+    "numeroRubrique": "3140",
+    "nature": "autres combustibles",
+    "alinea": "b",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "2915",
+    "nature": "Chauffage (procédé de) fluide caloporteur organique combustible",
+    "alinea": "1.a",
+    "regimeAutoriseAlinea": "Enregistrement",
+    "quantiteTotale": "85000.000",
+    "unite": "L",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4001",
+    "nature": "Installations présentant un grand nombre de substances",
+    "alinea": null,
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "1630",
+    "nature": "Soude ou potasse caustique",
+    "alinea": "2",
+    "regimeAutoriseAlinea": "Déclaration",
+    "quantiteTotale": "210.000",
+    "unite": "t",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "2515",
+    "nature": "Broyage, concassage,...et autres produits minéraux ou déchets non dangereux inertes",
+    "alinea": "1.b",
+    "regimeAutoriseAlinea": "Déclaration",
+    "quantiteTotale": "155.000",
+    "unite": "kW",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "1436",
+    "nature": "Liquides combustibles de point éclair compris entre 60° C et 93° C (stockage ou emploi de)",
+    "alinea": "2",
+    "regimeAutoriseAlinea": "Déclaration avec contrôle",
+    "quantiteTotale": "315.000",
+    "unite": "t",
+    "dateMotif": "08/12/2022"
+  },
+  {
+    "numeroRubrique": "2660",
+    "nature": "Supérieure à 10 t/j",
+    "alinea": "a",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4421",
+    "nature": "Peroxydes organiques type C ou type D",
+    "alinea": "1",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": "45.000",
+    "unite": "t",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "1414",
+    "nature": "Gaz inflammables liquéfiés (remplissage ou distribution)",
+    "alinea": "3",
+    "regimeAutoriseAlinea": "Déclaration avec contrôle",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "2921",
+    "nature": "Installations de refroidissement évaporatif",
+    "alinea": "1.a",
+    "regimeAutoriseAlinea": "Enregistrement",
+    "quantiteTotale": "382.800",
+    "unite": "kW",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "1185",
+    "nature": "Quantité susceptible d'être présente",
+    "alinea": "2.a",
+    "regimeAutoriseAlinea": "Déclaration avec contrôle",
+    "quantiteTotale": "402.600",
+    "unite": "kg",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "3710",
+    "nature": "Traitement des eaux résiduaires",
+    "alinea": null,
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "3420",
+    "nature": "gaz",
+    "alinea": "a",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "2750",
+    "nature": "Station d'épuration collective d'eaux résiduaires industrielles",
+    "alinea": null,
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4718",
+    "nature": "Gaz inflammables liquéfiés de catégorie 1 et 2",
+    "alinea": "1",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "2662",
+    "nature": "Stockage de polymères enregistré",
+    "alinea": "1",
+    "regimeAutoriseAlinea": "Enregistrement",
+    "quantiteTotale": "125000.000",
+    "unite": "m3",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "1185",
+    "nature": "Quantité de fluide susceptible d'être présente",
+    "alinea": "3.2",
+    "regimeAutoriseAlinea": "Déclaration",
+    "quantiteTotale": "250.000",
+    "unite": "kg",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4130",
+    "nature": "Toxicité aiguë catégorie 3 pour les voies d'exposition par inhalation",
+    "alinea": "2.a",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": "11.000",
+    "unite": "t",
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "3410",
+    "nature": "matières plastiques",
+    "alinea": "h",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "3110",
+    "nature": "Combustion",
+    "alinea": null,
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": "349.000",
+    "unite": "MW",
+    "dateMotif": "08/12/2022"
+  },
+  {
+    "numeroRubrique": "4734",
+    "nature": "Produits pétroliers spécifiques et carburants de substitution",
+    "alinea": "2.a",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4725",
+    "nature": "Oxygène (numéro CAS 7782-44-7)",
+    "alinea": "2",
+    "regimeAutoriseAlinea": "Déclaration",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4741",
+    "nature": "Mélanges d'hypochlorite de sodium classés dans la catégorie de toxicité aquatique aiguë 1",
+    "alinea": "2",
+    "regimeAutoriseAlinea": "Déclaration avec contrôle",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "08/12/2022"
+  },
+  {
+    "numeroRubrique": "4741",
+    "nature": "Mélanges d'hypochlorite de sodium classés dans la catégorie de toxicité aquatique aiguë 1",
+    "alinea": "2",
+    "regimeAutoriseAlinea": "Déclaration avec contrôle",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "3410",
+    "nature": "hydrocarbures simples",
+    "alinea": "a",
+    "regimeAutoriseAlinea": "Autorisation",
+    "quantiteTotale": null,
+    "unite": null,
+    "dateMotif": "28/05/2019"
+  },
+  {
+    "numeroRubrique": "4331",
+    "nature": "Liquides inflammables de catégorie 2 ou catégorie 3",
+    "alinea": "2",
+    "regimeAutoriseAlinea": "Enregistrement",
+    "quantiteTotale": "440.000",
+    "unite": "t",
+    "dateMotif": "08/12/2022"
+  }
 ]
