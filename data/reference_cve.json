@@ -1,0 +1,83 @@
+﻿[
+    {
+        "numeroRubrique":  "2713",
+        "nature":  "MÃ©taux et dÃ©chets de mÃ©taux (transit)",
+        "alinea":  "2",
+        "regimeAutoriseAlinea":  "DÃ©claration",
+        "quantiteTotale":  "115.000",
+        "unite":  "m2",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "2771",
+        "nature":  "Traitement thermique de dÃ©chets non dangereux",
+        "alinea":  null,
+        "regimeAutoriseAlinea":  "Autorisation",
+        "quantiteTotale":  null,
+        "unite":  null,
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "2715",
+        "nature":  "Transit, regroupement ou tri de dÃ©chets non dangereux de verre",
+        "alinea":  null,
+        "regimeAutoriseAlinea":  "DÃ©claration",
+        "quantiteTotale":  "260.000",
+        "unite":  "m3",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "2794",
+        "nature":  "Broyage de dÃ©chets verts",
+        "alinea":  "1",
+        "regimeAutoriseAlinea":  "Enregistrement",
+        "quantiteTotale":  "210.000",
+        "unite":  "t/j",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "2910",
+        "nature":  "Combustion",
+        "alinea":  "A.2",
+        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
+        "quantiteTotale":  "3.000",
+        "unite":  "MW",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "2714",
+        "nature":  "dÃ©chets non dangereux de papiers, plastiques, bois,â¦ (transit) hors 2710,2711 et 2719",
+        "alinea":  "1",
+        "regimeAutoriseAlinea":  "Enregistrement",
+        "quantiteTotale":  "6830.000",
+        "unite":  "m3",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "2716",
+        "nature":  "dÃ©chets non dangereux non inertes (transit)",
+        "alinea":  "1",
+        "regimeAutoriseAlinea":  "Enregistrement",
+        "quantiteTotale":  "12880.000",
+        "unite":  "m3",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "3520",
+        "nature":  "pour les dÃ©chets non dangereux",
+        "alinea":  "a",
+        "regimeAutoriseAlinea":  "Autorisation",
+        "quantiteTotale":  "12.000",
+        "unite":  "t/h",
+        "dateMotif":  "22/10/2026"
+    },
+    {
+        "numeroRubrique":  "4510",
+        "nature":  "Dangereux pour l\u0027environnement aquatique de catÃ©gorie aiguÃ« 1 ou chronique 1",
+        "alinea":  "2",
+        "regimeAutoriseAlinea":  "DÃ©claration avec contrÃ´le",
+        "quantiteTotale":  "22.750",
+        "unite":  "t",
+        "dateMotif":  "22/10/2026"
+    }
+]
