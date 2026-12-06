@@ -32,6 +32,19 @@ API Géorisques → PDF → diagnostic natif/scan → OCR Tesseract → texte �
 La valeur manquée (rubrique 2714, 6 830 m³) cumule deux difficultés : une unité dont l'exposant a été perdu par l'OCR, et une valeur de référence qui est la somme de deux sous-totaux.
 
 **Donnée absente de l'API** : l'arrêté indique une puissance thermique nominale du four de 29,3 MW, information utile pour une étude de valorisation de chaleur.
+## Utilisation par un agent IA (MCP)
+
+Le pipeline est exposé comme serveur MCP (`serveur_mcp.py`, bibliothèque `mcp` en version 1), avec trois outils :
+
+| Outil | Rôle |
+|---|---|
+| `rubriques_officielles` | rubriques déclarées dans l'API Géorisques pour un site |
+| `rechercher_dans_arrete` | recherche d'un mot dans le texte OCR, avec le numéro de page |
+| `lire_page` | texte complet d'une page de l'arrêté |
+
+Exemple dans VS Code (Copilot, mode Agent, configuration `.vscode/mcp.json`) :
+« Quelle est la puissance thermique du four du CVE de Dunkerque ? Donne la page source. »
+Réponse de l'agent : 29,3 MW, page 58 de l'arrêté du 22 octobre 2026. Cette donnée n'apparaît pas dans l'API.
 
 ## Limites et pistes
 
